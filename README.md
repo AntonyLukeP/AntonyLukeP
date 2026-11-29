@@ -222,7 +222,7 @@
   </a>
   &nbsp;&nbsp;&nbsp;
   <!-- PLACEHOLDER: Replace YOUR_LINKEDIN_HANDLE with your verified LinkedIn profile slug -->
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE" target="_blank">
+  <a href="https://www.linkedin.com/in/antony-luke-06b49430b/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="42" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;&nbsp;

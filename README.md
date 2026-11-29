@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/AntonyLukeP">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=%3E+ROLE%3A+BACKEND+SOFTWARE+ENGINEER;%3E+CORE+STACK%3A+JAVA+%C2%B7+SPRING+BOOT+%C2%B7+POSTGRESQL;%3E+EXPLORING%3A+DISTRIBUTED+SYSTEMS+%26+APACHE+KAFKA;%3E+STATUS%3A+BUILDING+RELIABLE+%26+SCALABLE+SYSTEMS" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=%3E+ROLE%3A+BACKEND+SOFTWARE+ENGINEER;%3E+CORE+STACK%3A+JAVA+%C2%B7+SPRING+BOOT+%C2%B7+POSTGRESQL;%3E+STATUS%3A+BUILDING+RELIABLE+%26+SCALABLE+SYSTEMS" alt="Typing SVG" />
   </a>
 </p>
 

@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-  <img src="assets/branding/hero-banner.svg" alt="Antony Luke — Backend Software Engineer Banner" width="100%" />
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=antonylukep"><img src="https://www.gitskins.com/api/readme-reference/hero?username=antonylukep&theme=neon&role=Backend%20Software%20Engineer&location=India&v=readme-reference-2" width="100%" alt="Antony Luke P profile banner" /></a>
 </p>
 
 <p align="center">
@@ -188,6 +188,10 @@
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=AntonyLukeP&bg_color=0D1117&color=38BDF8&line=2F81F7&point=2EA043&area=true&area_color=2F81F7&hide_border=false" alt="Contribution Graph" width="100%" />
   </a>
 </p> -->
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=antonylukep&theme=neon&style=aura" width="100%" alt="Contribution activity" />
+</p>
 
 <!--
   CONTRIBUTION CALENDAR (via .github/workflows/metrics.yml):
